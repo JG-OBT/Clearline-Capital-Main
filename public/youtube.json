@@ -1,8 +1,15 @@
 {
   "channelId": "UCHIFSavpHG0kGXNlZrrMVwQ",
-  "fetchedAt": "2026-12-07T15:45:28.807Z",
+  "fetchedAt": "2026-12-08T04:40:30.070Z",
   "channelTitle": "Oscar Lindhardt",
   "items": [
+    {
+      "title": "Private Equity Underdog: The Last Attempt in 2026",
+      "published": "2026-12-07T16:00:26+00:00",
+      "videoId": "EXqI6CejyRc",
+      "link": "https://www.youtube.com/watch?v=EXqI6CejyRc",
+      "thumbnail": "https://i2.ytimg.com/vi/EXqI6CejyRc/hqdefault.jpg"
+    },
     {
       "title": "Private Equity Underdog: Buying a $560K/Month Business with Debt",
       "published": "2026-11-08T15:45:13+00:00",
@@ -100,13 +107,6 @@
       "videoId": "Rc-eLabpE3c",
       "link": "https://www.youtube.com/watch?v=Rc-eLabpE3c",
       "thumbnail": "https://i3.ytimg.com/vi/Rc-eLabpE3c/hqdefault.jpg"
-    },
-    {
-      "title": "I chased my dream of starting a private equity firm… this is how to break in.",
-      "published": "2026-01-25T16:30:17+00:00",
-      "videoId": "i4GOSZUVUzc",
-      "link": "https://www.youtube.com/watch?v=i4GOSZUVUzc",
-      "thumbnail": "https://i2.ytimg.com/vi/i4GOSZUVUzc/hqdefault.jpg"
     }
   ]
 }
